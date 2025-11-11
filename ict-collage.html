@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICT Tools and Applications Collage</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #7f8c8d;
+            margin-bottom: 40px;
+            font-size: 1.1em;
+        }
+
+        .collage-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 30px;
+        }
+
+        .ict-card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 3px solid #e0e0e0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ict-card:hover {
+            transform: translateY(-10px) rotate(1deg);
+            box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+        }
+
+        .ict-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: linear-gradient(45deg, transparent, rgba(255,255,255,0.3), transparent);
+            transform: rotate(45deg);
+            transition: 0.5s;
+        }
+
+        .ict-card:hover::before {
+            left: 100%;
+        }
+
+        .icon-container {
+            width: 100%;
+            height: 180px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .icon {
+            font-size: 80px;
+            filter: drop-shadow(0 4px 8px rgba(0,0,0,0.2));
+        }
+
+        .label {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 10px;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .description {
+            font-size: 0.95em;
+            color: #34495e;
+            line-height: 1.6;
+            text-align: center;
+            padding: 0 5px;
+        }
+
+        .print-btn {
+            display: block;
+            margin: 30px auto;
+            padding: 15px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            transition: all 0.3s ease;
+        }
+
+        .print-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 20px;
+            }
+            .print-btn {
+                display: none;
+            }
+            .ict-card {
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            .collage-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🖥️ ICT Tools & Applications Collage 🖥️</h1>
+        <p class="subtitle">Information and Communication Technology in Our Daily Lives</p>
+
+        <div class="collage-grid">
+            <!-- Computer -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">💻</div>
+                </div>
+                <div class="label">Computer</div>
+                <div class="description">Computers help people process information, create documents, analyze data, and perform complex calculations for work and education.</div>
+            </div>
+
+            <!-- Smartphone -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">📱</div>
+                </div>
+                <div class="label">Smartphone</div>
+                <div class="description">Smartphones enable people to communicate instantly, access the internet, take photos, and use various applications anywhere, anytime.</div>
+            </div>
+
+            <!-- Internet/WiFi -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">🌐</div>
+                </div>
+                <div class="label">Internet</div>
+                <div class="description">The internet connects billions of people worldwide, allowing them to share information, communicate, and access unlimited resources instantly.</div>
+            </div>
+
+            <!-- Email -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">📧</div>
+                </div>
+                <div class="label">Email</div>
+                <div class="description">Email helps people send and receive messages, documents, and files quickly and efficiently for personal and professional communication.</div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">👥</div>
+                </div>
+                <div class="label">Social Media</div>
+                <div class="description">Social media platforms help people connect with friends and family, share experiences, and build communities across the globe.</div>
+            </div>
+
+            <!-- Video Conferencing -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">🎥</div>
+                </div>
+                <div class="label">Video Conferencing</div>
+                <div class="description">Video conferencing tools enable people to hold virtual meetings, attend online classes, and see loved ones from anywhere in the world.</div>
+            </div>
+
+            <!-- Cloud Storage -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">☁️</div>
+                </div>
+                <div class="label">Cloud Storage</div>
+                <div class="description">Cloud storage helps people save, backup, and access their files from any device, ensuring data is safe and always available.</div>
+            </div>
+
+            <!-- E-Learning -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">📚</div>
+                </div>
+                <div class="label">E-Learning Platforms</div>
+                <div class="description">E-learning platforms help students access educational content, take online courses, and learn new skills at their own pace.</div>
+            </div>
+
+            <!-- GPS/Maps -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">🗺️</div>
+                </div>
+                <div class="label">GPS & Maps</div>
+                <div class="description">GPS and digital maps help people navigate to destinations, find locations, and explore new places with turn-by-turn directions.</div>
+            </div>
+
+            <!-- E-Commerce -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">🛒</div>
+                </div>
+                <div class="label">E-Commerce</div>
+                <div class="description">E-commerce platforms help people shop online, compare prices, and have products delivered directly to their homes conveniently.</div>
+            </div>
+
+            <!-- Digital Camera -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">📷</div>
+                </div>
+                <div class="label">Digital Camera</div>
+                <div class="description">Digital cameras help people capture memories, create content, and document important moments with high-quality images and videos.</div>
+            </div>
+
+            <!-- Printer/Scanner -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">🖨️</div>
+                </div>
+                <div class="label">Printer & Scanner</div>
+                <div class="description">Printers and scanners help people convert digital documents to physical copies and digitize paper documents for easy storage.</div>
+            </div>
+
+            <!-- Database -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">🗄️</div>
+                </div>
+                <div class="label">Database Systems</div>
+                <div class="description">Database systems help organizations store, organize, and retrieve large amounts of information efficiently for business operations.</div>
+            </div>
+
+            <!-- Mobile Apps -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">📲</div>
+                </div>
+                <div class="label">Mobile Applications</div>
+                <div class="description">Mobile apps help people perform specific tasks like banking, fitness tracking, entertainment, and productivity on their smartphones.</div>
+            </div>
+
+            <!-- AI Assistant -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">🤖</div>
+                </div>
+                <div class="label">AI Assistants</div>
+                <div class="description">AI assistants help people get quick answers, automate tasks, set reminders, and control smart devices using voice commands.</div>
+            </div>
+
+            <!-- Cybersecurity -->
+            <div class="ict-card">
+                <div class="icon-container">
+                    <div class="icon">🔒</div>
+                </div>
+                <div class="label">Cybersecurity</div>
+                <div class="description">Cybersecurity tools help people protect their personal information, prevent data breaches, and stay safe from online threats.</div>
+            </div>
+        </div>
+
+        <button class="print-btn" onclick="window.print()">🖨️ Print Collage</button>
+    </div>
+
+    <script>
+        // Add subtle animation on load
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.ict-card');
+            cards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                setTimeout(() => {
+                    card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, index * 100);
+            });
+        });
+    </script>
+</body>
+</html>
